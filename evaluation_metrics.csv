@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,0.9999604420991004
+False Positive Rate (BENIGN),0.0
+Training Time (seconds),113.63268065452576
+Total Inference Time (seconds),1.6539845920001426
+Average Inference Time (ms/data),0.013085631715943754

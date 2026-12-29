@@ -1,0 +1,45 @@
+
+SENTINELAI - FINAL MODEL EVALUATION
+
+Model: Random Forest
+Jumlah fitur: 78
+Jumlah data pengujian: 126397
+
+ACCURACY
+99.9960%
+
+MACRO AVERAGE
+Precision: 0.999984
+Recall: 0.999581
+F1-score: 0.999782
+
+WEIGHTED AVERAGE
+Precision: 0.999960
+Recall: 0.999960
+F1-score: 0.999960
+
+CONFUSION MATRIX
+[[106428, 0, 0],
+ [2, 1828, 0],
+ [3, 0, 18136]]
+
+FALSE POSITIVE RATE
+0%
+
+FALSE NEGATIVE RATE
+0.0250%
+
+TRAINING TIME
+113.632681 seconds
+
+TOTAL INFERENCE TIME
+1.653985 seconds
+
+AVERAGE INFERENCE TIME
+0.013086 ms/data
+
+Model: 100 estimators
+Maximum depth: 20
+
+Note:
+Results are based on the current test dataset.
