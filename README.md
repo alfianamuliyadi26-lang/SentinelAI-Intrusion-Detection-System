@@ -160,3 +160,8 @@ SentinelAI is developed as an academic cybersecurity project to demonstrate the 
 
 **Project:** SentinelAI – AI-Based Intrusion Detection and Response System  
 **Repository:** SentinelAI-Intrusion-Detection-System
+## 11. Demonstration Video
+
+Watch the SentinelAI system demonstration:
+
+[SentinelAI Demonstration Video](demo/Video%20Demonstrasi%20.mp4)
